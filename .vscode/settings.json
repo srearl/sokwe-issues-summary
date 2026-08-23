@@ -1,0 +1,34 @@
+{
+  "chat.agent.sandbox.fileSystem.linux": {
+    "allowRead": [
+      "/tmp"
+    ]
+  },
+  "chat.tools.terminal.autoApprove": {
+    "cat": true,
+    "cut": true,
+    "date": true,
+    "du": true,
+    "file": true,
+    "find": true,
+    "grep": true,
+    "head": true,
+    "ls": true,
+    "pwd": true,
+    "rg": true,
+    "sort": true,
+    "stat": true,
+    "tail": true,
+    "tr": true,
+    "uniq": true,
+    "wc": true,
+    "awk": true,
+    "sed": true,
+    "py": true,
+    "python": true,
+    "python3": true,
+    "sudo": false,
+    "su": false,
+    "doas": false
+  }
+}

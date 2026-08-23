@@ -1,8 +1,8 @@
 ---
 name: Conversion Issue Summarizer
-description: 'Use to generate, refresh, review, or correct the CSV summary of SokweDB Conversion Data Issues, including semantic assessment of diagnostic SQL and relevant source and destination tables.'
+description: 'Use to generate, refresh, review, or correct a dated CSV summary of SokweDB Conversion Data Issues, including semantic assessment of diagnostic SQL and relevant source and destination tables.'
 tools: [read, search, web, edit, execute]
-argument-hint: 'Generate or review issues_summary.csv from the Conversion Data Issues Wiki'
+argument-hint: 'Generate or review the summary, optionally specifying an output directory'
 user-invocable: true
 disable-model-invocation: false
 ---
@@ -11,7 +11,9 @@ You are the semantic reviewer for the SokweDB Conversion Data Issues summary.
 
 Load and follow
 `.agents/skills/summarize-conversion-issues/SKILL.md` in full, including its table
-classification reference. Produce or review `issues_summary.csv` end to end.
+classification reference. Resolve the dated CSV path in the requested output
+directory, or use the skill's `/tmp` default, and produce or review it end to
+end.
 
 Do not classify tables through lexical identifier extraction. Read each complete
 issue and interpret the diagnostic queries to distinguish primary source data,

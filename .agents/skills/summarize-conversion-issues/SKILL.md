@@ -7,8 +7,16 @@ user-invocable: true
 
 # Summarize Conversion Issues
 
-Produce `issues_summary.csv` from the authoritative Conversion Data Issues Wiki.
-This is a semantic review task, not identifier extraction.
+Produce a dated issues summary CSV from the authoritative Conversion Data
+Issues Wiki. This is a semantic review task, not identifier extraction.
+
+## Output
+
+- If the user specifies an output directory, use it; otherwise, use `/tmp`.
+- Always name the file `issues_summary_YYYY-MM-DD.csv`, using the current local
+   date in ISO format at execution time.
+- Create the output directory when it does not already exist.
+- Report the resolved output path in the final response.
 
 Read [table-classification.md](./references/table-classification.md) before
 classifying any issue.
@@ -64,7 +72,7 @@ Keep cells concise but specific. Do not add columns.
 
 ## Incremental Refresh
 
-When `issues_summary.csv` already exists:
+When the resolved dated output file already exists:
 
 1. Fetch and analyze the current Wiki rather than blindly preserving old rows.
 2. Use the existing CSV as review context, not as an authoritative source.
